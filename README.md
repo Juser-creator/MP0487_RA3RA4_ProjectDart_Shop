@@ -1,14 +1,87 @@
+# Shop Application
 
+A command-line shop application with cart functionality and an advanced discount system. This Dart application demonstrates interactive CLI development, collection management, and test-driven development practices.
 
-Application Working:
+## Project Focus
 
-The application is working correctly.
+This project provides:
+- **Interactive Shopping Experience**: Browse products, add/remove items from cart
+- **Discount System**: Apply percentage-based discounts to cart totals
+- **Cart Management**: View, update, and calculate totals with applied discounts
+- **Command-line Interface**: User-friendly interactive menu for shopping operations
 
-Here are two screenshots showing the application running successfully.
+## How to Run the Project Locally
 
-Screenshots:
-<img width="561" height="422" alt="image" src="https://github.com/user-attachments/assets/326ccf21-b531-4c22-8402-a9a0b1c5f89b" />
+### 1. Get Dependencies
+First, fetch all project dependencies:
 
-<img width="486" height="357" alt="image" src="https://github.com/user-attachments/assets/83f03107-812a-4514-96e7-efdf0d5e4066" />
+```bash
+dart pub get
+```
 
-<img width="434" height="386" alt="image" src="https://github.com/user-attachments/assets/6c3aa3f8-e034-4dc5-bd8b-97852cf78ed0" />
+### 2. Run the Application
+Execute the main application with:
+
+```bash
+dart run bin/main.dart
+```
+
+Or alternatively:
+
+```bash
+dart run
+```
+
+The application will start an interactive command-line menu where you can:
+- View available products in the catalog
+- Add products to your shopping cart
+- Remove items from your cart
+- View cart contents and total price
+- Apply discount codes
+- Checkout
+
+## How to Launch Tests Locally
+
+### Run All Tests
+Execute the complete test suite:
+
+```bash
+dart test
+```
+
+### Run Tests with Verbose Output
+For detailed test execution information:
+
+```bash
+dart test -v
+```
+
+### Run Specific Test File
+To run only a specific test file:
+
+```bash
+dart test test/shop_test.dart
+```
+
+## Project Structure
+
+```
+shop/
+├── bin/
+│   └── main.dart           # Application entry point
+├── lib/
+│   └── src/
+│       ├── constants.dart  # Application constants
+│       ├── internal.dart   # Core business logic and models
+├── test/
+│   └── shop_test.dart      # Unit tests
+├── pubspec.yaml            # Project dependencies and configuration
+├── analysis_options.yaml   # Dart analysis rules
+└── README.md               # This file
+```
+
+## Dependencies
+
+- **lints**: ^6.0.0 - Dart linting rules for code quality
+- **test**: ^1.25.6 - Testing framework for Dart
+
